@@ -1,0 +1,500 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta charset="UTF-8">
+    <title>TravelEase</title>
+
+ 
+<header>
+
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+      <a class="navbar-brand" href="#">
+        <span style="color:orange;">T</span>ravelEase
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#book">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#review">Reviews</a></li>
+          <li 
+          
+        </ul>
+      </div>
+
+      
+     
+<div class="d-flex align-items-center">
+
+
+    <!-- Search Box -->
+    <div class="search-box" id="searchBox">
+        <input type="text" placeholder="Search...">
+    </div>
+
+     <!-- Search Icon -->
+ <i class="bi bi-search text-white me-3" onclick="toggleSearch()" style="cursor:pointer;"></i>
+
+
+
+ 
+
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#signupModal">
+  Sign Up
+</button>
+
+<div class="modal fade" id="signupModal">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 bg-transparent">
+
+      <div class="login-container position-relative">
+
+        <!--- Cross button  -->
+        <button type="button" 
+                class="btn-close position-absolute top-0 end-0 m-2"
+                data-bs-dismiss="modal"></button>
+
+        <h2>Sign Up</h2>
+
+        <form id="signupForm">
+
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" required>
+          </div>
+
+          <button type="submit" class="btn btn-warning w-100 mt-3">
+            Sign Up
+          </button>
+
+        </form>
+
+        <p class="mt-3">
+          Already have an account? <a href="#">Sign in</a>
+        </p>
+
+      </div>
+
+    </div>
+
+
+   
+
+
+    </div>
+  </nav>
+</header>
+
+
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> -->
+
+<body>
+
+
+
+<!-- Hero Section -->
+<div class="hero">
+
+    <!-- Background Video -->
+     <video autoplay muted loop id ="bg-video">
+        <source src="856479-uhd_4096_2160_25fps (1) (1).mp4" type="video/mp4">
+    
+     </video>
+    
+    <!-- Content -->
+    <div class="hero-content">
+        <h1>Explore The World 🌍</h1>
+        <p>Travel with us and discover new places</p>
+        <!-- <a href="#book" class="btn">Book Now</a> -->
+        <a href="#book" class="btn btn-warning">Book Now</a>
+
+
+    </div>
+
+</div>
+<section class="packages" id="packages">
+
+
+    <h1 class="heading">
+        <span>p</span>
+        <span>a</span>
+        <span>c</span>
+        <span>k</span>
+        <span>a</span>
+        <span>g</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+    <div class="row">
+
+        <!-- Package 1 -->
+       <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="View from olive bar, vagator,Goa.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Goa </h5>
+                    <p>3 Days / 2 Nights</p>
+                    <p>₹10,000</p>
+                    <button class="btn btn-warning">Search Places</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Package 2 -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="Manali mall road lights.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Manali </h5>
+                    <p>5 Days / 4 Nights</p>
+                    <p>₹15,000</p>
+                    <button class="btn btn-warning">Search Places</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Package 3 -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="Hawa mahal in Jaipur, Rajasthan.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Jaipur </h5>
+                    <p>6 Days / 5 Nights</p>
+                    <p>₹20,000</p>
+                    <button onclick="openMap('Jaipur')" class="btn btn-warning">Search Places</button>
+                </div>
+            </div>
+        </div>
+        <!-- Package 4 -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="Waikiki Beach.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Hawaiii</h5>
+                    <p>6 Days / 5 Nights</p>
+                    <p>₹20,000</p>
+                    <button class="btn btn-warning">Search Places</button>
+                </div>
+            </div>
+        </div>
+        <!-- Package 5-->
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="download (4).jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Tamil Nadu</h5>
+                    <p>6 Days / 5 Nights</p>
+                    <p>₹20,000</p>
+                    <button class="btn btn-warning">search places</button>
+                </div>
+            </div>
+        </div>
+        <!-- Package 6 -->
+        <div class="col-md-4 mb-4">
+
+            <div class="card">
+                <img src="gangaur ghat ,udaipur.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Gujarat</h5>
+                    <p>6 Days / 5 Nights</p>
+                    <p>₹20,000</p>
+                    <button class="btn btn-warning">search Places</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <section id="book">
+  <!-- booking content -->
+</section>
+
+    
+
+    <h1 class="heading">
+        <span>b</span>
+        <span>o</span>
+        <span>o</span>
+        <span>k</span>
+        <span class="space"></span>
+         <span>n</span>
+         <span>o</span>
+         <span>w</span>
+
+    </h1>
+
+  <div class="book-container">
+
+    <div class="book-img">
+      <img src="book.image.png" alt="travel image">
+    </div>
+
+    <div class="book-form">
+      
+
+      <form>
+        <label>Where To</label>
+        <input type="text" placeholder="Search places">
+
+        <label>How Many</label>
+        <input type="number" placeholder="Number of guests">
+
+        <label>Arrivals</label>
+        <input type="date">
+
+        <label>Leaving</label>
+        <input type="date">
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+
+  </div>
+
+</section>
+
+        
+
+
+  
+<!-- services section start here -->
+
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="services" id="services">
+
+    <h1 class="heading">
+        <span>S</span>
+        <span>E</span>
+        <span>R</span>
+        <span>V</span>
+        <span>I</span>
+        <span>C</span>
+        <span>E</span>
+        <span>S</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <i class="fas fa-hotel"></i>
+            <h3>Affordable Hotels</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-utensils"></i>
+            <h3>Food And Drinks</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-bullhorn"></i>
+            <h3>Safety Guide</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-globe"></i>
+            <h3>Around The World</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-plane"></i>
+            <h3>Fastest Travel</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+        <div class="box">
+            <i class="fas fa-hiking"></i>
+            <h3>Adventures</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- contact section start here -->
+<section class="contact" id="contact">
+
+    <h1 class="heading">
+        <span>C</span>
+        <span>O</span>
+        <span>N</span>
+        <span>T</span>
+        <span>A</span>
+        <span>C</span>
+        <span>T</span>
+    </h1>
+
+    <div class="row">
+
+        <!-- Image -->
+        <div class="image">
+            <img src="Contact us.jpg" alt="Contact image">
+        </div>
+
+        <!-- Form -->
+        <form action="">
+            <div class="inputBox">
+                <input type="text" name="name" placeholder="Name" required>
+<input type="email" name="email" placeholder="Email" required>
+
+            </div>
+
+            <div class="inputBox">
+                <input type="tel" name="number" placeholder="Number">
+        <input type="text" name="subject" placeholder="Subject">
+            </div>
+
+            <textarea name="message" placeholder="Message" cols="30" rows="10"></textarea>
+
+
+            <input type="submit" value="Send Message" class="btn custom-btn">
+
+        </form>
+
+    </div>
+
+</section>
+<section  class="review" id="review">
+
+    <h1 class="heading">
+        <span>R</span>
+        <span>E</span>
+        <span>V</span>
+        <span>I</span>
+        <span>E</span>
+        <span>W</span>
+        <span>S</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+            <h3>Priya Sharma</h3>
+            <p>Best travel experience ever! Everything was well organized and smooth.</p>
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+            <h3>Rahul Verma</h3>
+            <p>Amazing service and great destinations. Highly recommended!</p>
+            <div class="stars">
+                ⭐⭐⭐⭐☆
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+            <h3>Anjali Gupta</h3>
+            <p>Very affordable and enjoyable trips. Will book again!</p>
+            <div class="stars">
+                ⭐⭐⭐⭐⭐
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- footer start here -->
+ <section class="footer" id="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>About Us</h3>
+            <p>We provide the best travel experience with affordable packages and amazing destinations around the world.</p>
+        </div>
+
+        <div class="box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Packages</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="box">
+            <h3>Contact Info</h3>
+            <p>📍 India</p>
+            <p>📞 +91 9876543210</p>
+            <p>✉️ travel@email.com</p>
+        </div>
+
+        <div class="box">
+            <h3>Follow Us</h3>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+        </div>
+
+    </div>
+
+    <h1 class="credit"> created by <span> your name </span> | all rights reserved! </h1>
+
+</section>
+
+
+
+<!-- JS Link -->
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>
